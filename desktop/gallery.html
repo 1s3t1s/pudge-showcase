@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'">
+  <title>Desktop Pudge · Animation gallery</title>
+  <link rel="stylesheet" href="../web/style.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="../web/index.html"><i class="glyph snout"></i>Pudge</a>
+    <a class="back" href="../web/index.html">Playground →</a>
+  </div>
+</header>
+<main>
+  <section class="console" aria-label="Animation player">
+    <div class="titlebar">
+      <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+      <strong>Desktop Pudge</strong><span id="number"></span>
+    </div>
+    <div class="stage">
+      <div id="figure"></div>
+      <h1 id="name" aria-live="polite"></h1>
+    </div>
+    <div class="keys">
+      <button id="prev" aria-label="Previous GIF">←</button>
+      <button id="replay">↻ Replay</button>
+      <button id="next" aria-label="Next GIF">→</button>
+    </div>
+  </section>
+  <section class="library" aria-label="Browse animations">
+    <div class="choice">
+      <select id="group" aria-label="Animation group"></select>
+      <button id="shuffle">Shuffle</button>
+    </div>
+    <div id="variants" role="group" aria-label="Crumb pattern" hidden></div>
+    <div id="tiles"></div>
+  </section>
+</main>
+<footer>
+  <a id="direct">Open original GIF ↗</a>
+  <button id="still" aria-pressed="false">Still previews</button>
+</footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+.bar{padding:0;height:70px}
+.back,#direct{font-weight:650;color:var(--rose)}
+main{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(30px,5vw,78px);align-items:center;padding:38px 0}
+.titlebar{font-size:15px;padding:0 16px}
+#number{text-align:right;min-width:82px}
+.stage{padding:18px 0 22px;text-align:center;background:radial-gradient(#edc8b5 1px,transparent 1.3px) 0 0 / 18px 18px,#fff1dc}
+#figure{position:relative;width:88%;margin:auto;aspect-ratio:272/208}
+#figure::before{content:"";position:absolute;background:#cf967350;width:53%;height:6%;left:23.5%;bottom:5%;border-radius:50%}
+#name{font:700 clamp(26px,2.5vw,36px)/1.2 var(--serif);letter-spacing:-.04em;margin:5px 0}
+img,canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
+#figure>*{position:relative}
+.keys,#variants,.choice{display:flex;gap:12px;align-items:center;justify-content:center}
+.keys{border-top:2px solid var(--edge);padding:18px 0 21px}
+button,select{border-radius:12px;border:2px solid var(--edge);background:var(--light);height:44px;color:var(--ink);padding:0 17px;font-weight:650}
+.keys button,#shuffle{box-shadow:0 3px var(--edge)}
+#prev,#next{font:600 24px/1 'Segoe UI',sans-serif;background:#fff2de}
+#replay{background:var(--peach)}
+#shuffle{background:#cbead5}
+button:active{transform:translateY(2px);box-shadow:none}
+.library{min-width:0;align-self:center}
+.choice{margin:0 0 18px}
+select{font-size:17px;cursor:pointer;min-width:0;flex:1;padding:0 10px}
+#variants{margin-bottom:13px;gap:6px}
+#variants button{flex:auto;font-size:14px;height:36px;padding:0 4px}
+#tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#tiles button{display:block;min-width:0;height:auto;border:1px solid #dbc2b1;border-radius:16px;font-size:14px;padding:5px 5px 10px;line-height:1.2}
+#tiles img,#tiles canvas{margin-bottom:3px;aspect-ratio:272/208}
+#tiles [aria-pressed=true],#variants [aria-pressed=true]{border-color:var(--edge);outline:1px solid var(--edge);background:#ffdedb;box-shadow:2px 3px var(--edge)}
+#tiles button:hover,.keys button:hover,#shuffle:hover{background:#ffe4cb}
+#tiles button:focus-visible,#variants button:focus-visible{outline:3px solid #306588}
+#still{padding:0 12px;background:transparent;border:1px solid #c3a99a;height:34px}
+@media(max-width:850px){
+  .bar{height:56px}
+  main{display:block;max-width:530px;padding:20px 0}
+  .console{margin-bottom:24px}
+  #figure{width:65%;max-width:260px}
+  .stage{padding:2px 0 12px}
+  #name{margin:0;font-size:24px}
+  .keys{padding:10px 0 13px}
+  button,select{height:36px;padding:0 12px}
+  #tiles{gap:8px}
+  #tiles button{font-size:13px;padding:2px 3px 7px}
+  .choice{margin-bottom:12px}
+  select{font-size:15px}
+  .titlebar{font-size:13px;height:39px;padding:0 9px}
+  #number,.lights{min-width:58px}
+  #tiles img,#tiles canvas{max-width:114px;margin:0 auto 2px}
+}
+@media(max-width:370px){
+  .back{font-size:14px}
+  #tiles button{font-size:12px}
+  select{font-size:14px}
+}

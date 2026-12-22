@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Pudge · A pixel pet in three places</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="room.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="#play"><i class="glyph snout"></i>Pudge</a>
+    <nav aria-label="Portfolio">
+      <a href="#play" aria-current="page">Playground</a>
+      <a href="../desktop/gallery.html">GIFs</a>
+      <a href="#design">Design notes</a>
+      <a href="#architecture">Architecture</a>
+    </nav>
+    <button id="reset" class="flat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M4 9a9 9 0 1 1 1 9"/></svg>Reset demo</button>
+  </div>
+</header>
+<main>
+  <section id="play">
+    <div class="intro">
+      <h1>Meet <span class="keep">Pudge<span class="heart" aria-hidden="true"></span></span></h1>
+      <p>A little pixel pig who keeps you company through focus sessions, snack breaks and quiet evenings.</p>
+      <div class="picker" role="group" aria-label="Choose a demo">
+        <button data-mode="desktop" aria-pressed="true">
+          <span class="tile"><svg viewBox="0 0 32 32"><path d="M3 5h26v17H3zM16 22v5M10 27h12M4 18h24"/></svg></span>
+          <span>Desktop<small>Snacks &amp; focus</small></span>
+        </button>
+        <button data-mode="android" aria-pressed="false">
+          <span class="tile"><svg viewBox="0 0 32 32"><rect x="7" y="2" width="18" height="28" rx="4"/><path d="M14 6h4M15 26h2"/></svg></span>
+          <span>Android<small>Room &amp; daily care</small></span>
+        </button>
+        <button data-mode="web" aria-pressed="false">
+          <span class="tile"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M4 11h24M4 21h24"/></svg></span>
+          <span>Web<small>Remote feeding</small></span>
+        </button>
+      </div>
+    </div>
+    <div class="console" id="console">
+      <div class="titlebar">
+        <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <strong id="title">Desktop</strong>
+        <button id="phase" title="Change the room lighting">Day</button>
+      </div>
+      <div class="viewport">
+        <div class="room day">
+          <span id="bubble" role="status">Hi, you!</span>
+          <button class="pig idle" id="pet" aria-label="Pet Pudge"></button>
+        </div>
+      </div>
+      <div class="controls">
+        <div id="buttons"></div>
+        <p id="hint"></p>
+      </div>
+    </div>
+  </section>
+  <section class="essay" id="design" hidden>
+    <p class="eyebrow">My role · Solo designer</p>
+    <h1>Small gestures, clear choices.</h1>
+    <p class="lead">I shaped Pudge’s personality, pixel art, motion and interactions across Windows, Android and the web. I wanted the person at the keyboard to decide when to play.</p>
+    <article><span class="pose berry"></span><div><h2>Give a snack an ending</h2><p>The tart disappears in a few frames. A spot of blueberry under the snout lets you do one more kind thing. Wipe it away or keep working. Pudge cleans up on his own.</p><a href="#desktop">Try the tart →</a></div></article>
+    <article><span class="pose sleep"></span><div><h2>Let a person correct the story</h2><p>“I’m going to bed” and “I fell asleep” describe different moments. I kept the first as intent and made the second an editable estimate. A late update leaves the correction alone.</p><a href="#android">Try a correction →</a></div></article>
+    <article><span class="pose curious"></span><div><h2>Show what reached the desk</h2><p>A tap on a phone tells us someone asked to feed Pudge. It takes a reply to know the snack arrived. In this simulation, pause the link, pick a treat and reconnect.</p><a href="#web">Try a delayed delivery →</a></div></article>
+  </section>
+  <section class="essay" id="architecture" hidden>
+    <p class="eyebrow">System architecture</p>
+    <h1>One pet, three clients.</h1>
+    <p class="lead">Windows animates the pet. A local bridge carries requests and status. Android keeps care available offline. The web client offers a quick way to reach the desk.</p>
+    <div class="flow"><span>Android<br>or web</span><b>⇄</b><span>Local<br>bridge</span><b>⇄</b><span>Windows<br>pet</span></div>
+    <h2>Inside this showcase</h2>
+    <p>The three playground scenes run in one tab. A local state machine stands in for the bridge, including a one-snack queue. Switch demos to start a new scene. Reset returns to the opening scene.</p>
+    <p>The Windows and Android folders also contain standalone native demos. All three use the same sprite rows. None talks to another process, reads a device signal or saves a care record.</p>
+    <p><a href="#play">Back to the playground →</a></p>
+  </section>
+</main>
+<footer><span><i class="dot"></i>Offline demo &nbsp;·&nbsp; Fictional data</span><button id="motion" class="flat">Pause motion</button></footer>
+<noscript>This interactive preview needs JavaScript. The README also includes animated walkthroughs.</noscript>
+</body>
+</html>
