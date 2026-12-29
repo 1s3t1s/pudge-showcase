@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="86" viewBox="0 0 456 86" role="img" aria-labelledby="title">
+  <title id="title">Download Desktop Pudge for Windows</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#562f43" d="M14 0H442V4H450V10H456V76H450V82H442V86H14V82H6V76H0V10H6V4H14Z"/>
+    <path fill="#cf617f" d="M14 4H442V8H446V14H452V72H446V78H442V82H14V78H10V72H4V14H10V8H14Z"/>
+    <path fill="#ffaac3" d="M14 4H442V8H446V14H452V62H446V68H442V73H14V68H10V62H4V14H10V8H14Z"/>
+    <path fill="#ffd6dc" d="M14 4H442V8H446V14H10V8H14Z"/>
+    <path fill="#fff7e5" d="M18 8H438V12H18ZM10 14H16V20H10Z"/>
+    <path fill="#fff2d7" d="M30 21H66V25H72V59H66V63H30V59H24V25H30Z"/>
+    <path fill="#622c46" d="M44 27H52V40H60V44H56V48H52V52H44V48H40V44H36V40H44ZM33 51H37V55H59V51H63V59H33Z"/>
+    <path fill="#fff7df" d="M419 23H423V31H431V35H423V43H419V35H411V31H419ZM405 48H409V52H413V56H409V60H405V56H401V52H405Z"/>
+  </g>
+  <g text-anchor="middle" fill="#4b2137" font-family="Segoe UI, Arial, sans-serif">
+    <text x="237" y="41" font-size="25" font-weight="700">Download Desktop Pudge</text>
+    <text x="237" y="62" font-size="14" font-weight="600" letter-spacing="1.1">WINDOWS 10 / 11   ·   .EXE   ·   20.2 MB</text>
+  </g>
+</svg>

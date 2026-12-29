@@ -1,9 +1,16 @@
+<p align="center">
+  <a href="https://github.com/1s3t1s/pudge-showcase/releases/latest/download/Pudge.exe"><img src="media/download-windows.svg" width="440" alt="Download Desktop Pudge for Windows (.exe)"></a><br>
+  Open <a href="https://github.com/1s3t1s/pudge-showcase/releases/latest/download/Pudge.exe"><strong>Pudge.exe</strong></a> to play ·
+  <a href="docs/run.md#windows">Controls</a> ·
+  <a href="https://github.com/1s3t1s/pudge-showcase/releases/latest">Release notes &amp; checksum</a>
+</p>
+
 ![Pudge, a Windows desktop pet, gets a pat, eats a blueberry tart and curls up under a blanket.](media/pudge-desktop.gif)
 
 <p align="center">
-  <strong>A little pig for your Windows desktop.</strong><br>
+  <strong>Pet him, toss a snack or tuck him in for a nap.</strong><br>
   <a href="desktop/README.md">99 GIFs</a> ·
-  <a href="docs/run.md#windows">Windows demo</a> ·
+  <a href="docs/run.md#quick-windows-demo">Quick demo</a> ·
   <a href="docs/run.md#browser">Browser demo</a>
 </p>
 

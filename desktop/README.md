@@ -1,8 +1,8 @@
 # Desktop Pudge
 
-[← Showcase](../README.md) · [Windows demo](../docs/run.md#windows) · [Offline GIF player](gallery.html) · [After a snack](#after-a-snack)
+[← Showcase](../README.md) · **[Download Desktop Pudge](https://github.com/1s3t1s/pudge-showcase/releases/latest/download/Pudge.exe)** · [Controls](../docs/run.md#windows) · [Offline GIF player](gallery.html) · [After a snack](#after-a-snack)
 
-27 desktop animations and 72 variations for a messy snout. The Windows demo plays a selection.
+27 desktop animations and 72 variations for a messy snout. Desktop Pudge includes them all.
 
 ## Hello, Pudge
 
